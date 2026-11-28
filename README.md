@@ -34,4 +34,3 @@ python main.py --input data/raw_dataset.json --output reports --test-size 0.25 -
 
 This is an educational preprocessing pipeline, not a trained model or a production ETL service. No imputation, deduplication, scaling, or leakage-aware time/group splitting is implemented. Input is expected to be a JSON list; at least two valid records and a nonempty train/test split are required. The example is too small for meaningful model evaluation.
 
-The original validation and NumPy preprocessing functions were developed during coursework. Integration, schema alignment, additional checks, CLI, documentation and tests were prepared with AI assistance and should be reviewed by the author before publication.
